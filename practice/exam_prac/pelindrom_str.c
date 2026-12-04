@@ -1,16 +1,24 @@
 #include <stdio.h>
 
 int main() {
-char name[50];
-int i=0;
-printf("Enter String");
-gets(name);
-char copy[50];
-strcpy(copy,name);
-while(copy[i]!='\0'){
-    i++;
+char n[50];
+printf("Enter arry");
+gets(n);
+int len=0,count=0;
+for(int i=0;n[i]!='\0';i++){
+    len++;
 }
-for(int j=0;)
-
+for(int i=0;i<len;i++){
+    if(n[i]!=n[len-1-i]){
+count++;
+ break;
+    }
+   
+}
+if(count==0){
+    printf("pelindrom word");
+}
+else
+printf("NORT");
     return 0;
-}   
+}
