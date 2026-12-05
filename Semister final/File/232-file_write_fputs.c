@@ -3,7 +3,7 @@
 int main() {
 FILE *file;
 char name[20];
-file =fopen("Test.txt","a");
+file =fopen("Test.txt","w");
 if( file== NULL){
     printf("fiLE DOSE NOT EXIT");
 }
