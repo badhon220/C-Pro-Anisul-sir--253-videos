@@ -11,7 +11,7 @@ for(int i=2;i<n;i++){
     printf("\n");
     for(int j=0;j<n;j++){
         printf("%d ",a[j]);
-    
+
 }
     return 0;
 }
